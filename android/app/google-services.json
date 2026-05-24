@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640556314793",
+    "project_id": "comicbook-7e1be",
+    "storage_bucket": "comicbook-7e1be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640556314793:android:637be3bfa20ed6a32b39b8",
+        "android_client_info": {
+          "package_name": "com.example.comics_books"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDyQVvudKL1sLOGQLhae0TdWZuOXJQZ98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
